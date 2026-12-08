@@ -179,4 +179,10 @@
         background-size: cover;
     }
 
+    img#img4{
+        width: 100%;
+        margin: auto;
+        margin-bottom: 20px;
+    }
+
 }
