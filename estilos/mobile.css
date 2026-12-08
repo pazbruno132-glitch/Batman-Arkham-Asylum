@@ -128,6 +128,8 @@
         margin: auto;
         width: 100%;
         margin-bottom: 20px;
+        background-color: rgba(0, 0, 0, 0.603);
+        font-family: var(--fonte2);
     }
 
     table tr,td,th{
@@ -141,6 +143,40 @@
     td.td1{
         color: var(--cor4);
         text-align: right;
+    }
+
+    div.ct2{
+        display: flex;
+        flex-flow: row nowrap;
+        width: 100%;
+        gap: 10px;
+        margin-bottom: 20px;
+        background-color: black;
+        border-radius: 20px;
+        overflow: hidden;
+    }
+
+    div.ct2 p,h4{
+        font-family: var(--fonte2);
+        margin-bottom: 10px;
+        margin-top: 10px;
+        text-align: center;
+    }
+
+    div#img2{
+        background-image: url(../imagens/Highres_Screenshot_00006_resize.jpg);
+        width: 220px;
+        height: 110px;
+        background-position: center center;
+        background-size: cover;
+    }
+
+    div#img3{
+        background-image: url(../imagens/InGameCamera2.jpg);
+        width: 300px;
+        height: 110px;
+        background-position: center center;
+        background-size: cover;
     }
 
 }
