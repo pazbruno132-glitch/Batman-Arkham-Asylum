@@ -200,6 +200,12 @@ table {
   font-size: 0.92rem;
 }
 
+table > tbody {
+  display: table;
+  width: 100%;
+  table-layout: fixed;
+}
+
 table tr {
   border-bottom: 1px solid var(--cor3);
 }
