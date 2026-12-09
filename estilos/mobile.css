@@ -225,14 +225,18 @@ table th {
   background: var(--cor3);
   color: #fff;
   font-weight: 600;
+  text-align: center;
+  border: 1px solid rgb(75 75 75 );
 }
 
 table td {
   color: #d3d8df;
+  border: 1px solid rgb(75, 75, 75);
 }
 
 td.td1 {
   color: var(--cor4);
+  text-align: right;
 }
 
 .ct2 {
